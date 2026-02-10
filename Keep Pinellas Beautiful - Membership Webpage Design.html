@@ -1,0 +1,245 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=0.5">
+    <title>Uniform Logo Grid</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .logo-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .logo-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 30px;
+            justify-items: center;
+        }
+
+        .logo-item {
+            width: 100%;
+            max-width: 200px;
+        }
+
+        .logo-link {
+            display: block;
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            background: transparent;
+            border:none;
+            border-radius: 50%;
+            padding: 20px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .logo-link:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border-color: #333;
+        }
+
+        .logo-link img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+
+        .logo-link:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Optional: Add a title below each logo */
+        .logo-title {
+            text-align: center;
+            margin-top: 12px;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-size: 14px;
+            color: #666;
+            font-weight: 500;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .logo-grid {
+                grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+                gap: 20px;
+            }
+            
+            .logo-item {
+                max-width: 160px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="logo-container">
+        <div class="logo-grid">
+        
+            <!-- Logo 1 -->
+            <div class="logo-item">
+                <a href="https://www.cityofbelleairbeach.com/" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/1687289610290-Q0N4X63AJ4RTWZARTB49/Belleair+Beach+logo+no+border.gif?content-type=image%2Fgif" alt="Company 1 Logo">
+                </a>
+                <p class="logo-title">City of Bellair Beach</p>
+            </div>
+
+            <!-- Logo 2 -->
+            <div class="logo-item">
+                <a href="https://www.myclearwater.com/Home" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/1601090298700-ZOG1114GXVXD6ECBJM98/Clearwater+Logo.png?content-type=image%2Fpng" alt="Company 2 Logo">
+                </a>
+                <p class="logo-title">City of Clearwater</p>
+            </div>
+
+            <!-- Logo 3 -->
+            <div class="logo-item">
+                <a href="https://www.dunedin.gov/Home" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/92d62a0d-1dbb-4680-acd2-0cc33fca1e61/CityOfDunedinFloridaLg.png?content-type=image%2Fpng" alt="Company 3 Logo">
+                </a>
+                <p class="logo-title">City of Dunedin</p>
+            </div>
+
+            <!-- Logo 4 -->
+            <div class="logo-item">
+                <a href="https://mygulfport.us/" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/1687290302648-UEDO98HAT886OQW8YX4N/City+Seal.png?content-type=image%2Fpng" alt="Company 4 Logo">
+                </a>
+                <p class="logo-title">City of Gulfport</p>
+            </div>
+
+            <!-- Logo 5 -->
+            <div class="logo-item">
+                <a href="https://www.indian-rocks-beach.com/" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/da6a1356-4323-4247-a878-f2810df9b3c1/Untitled+design+%281%29.png?content-type=image%2Fpng" alt="Company 5 Logo">
+                </a>
+                <p class="logo-title">City of Indian Rocks Beach</p>
+            </div>
+
+            <!-- Logo 6 -->
+            <div class="logo-item">
+                <a href="https://www.largo.com/connect/city_manager_s_office/media_relations/brand.php" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/ffd11925-7b4b-4ddf-8e3b-0bd9bb836e66/City+of+largo+-+Transparent+.png?content-type=image%2Fpng" alt="Company 6 Logo">
+                </a>
+                <p class="logo-title">City of Largo</p>
+            </div> 
+            
+              <!-- Logo 7 -->
+            <div class="logo-item">
+                <a href="https://madeirabeachfl.gov/" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/1687290309946-TEE5F3AI1Q05RHOL4O4X/madeira+beach+logo+transparent.png?content-type=image%2Fpng" alt="Company 7 Logo">
+                </a>
+                <p class="logo-title">City of Madeira Beach</p>
+            </div> 
+            
+                         <!-- Logo 8 -->
+            <div class="logo-item">
+                <a href="https://www.myoldsmar.com/" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/1687290361894-TXE0DKMXQ690FOQ5CRMV/PARTNERSHIP_OLDSMAR_SEAL_878X878.png?content-type=image%2Fpng" alt="Company 8 Logo">
+                </a>
+                <p class="logo-title">City of Oldsmar</p>
+                
+            </div> 
+                        <!-- Logo 9 -->
+            <div class="logo-item">
+                <a href="https://www.cityofsafetyharbor.com/" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/4011c2ee-3c08-4ece-9751-8b167d05988f/City+of+safety+hardbor+-+Transparent.png?content-type=image%2Fpng" alt="Company 9 Logo">
+                </a>
+                <p class="logo-title">City of Safety Harbor</p>
+            </div> 
+            
+                            <!-- Logo 10 -->
+            <div class="logo-item">
+                <a href="https://www.myseminole.com/website/default.html#gsc.tab=0" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/da6a1356-4323-4247-a878-f2810df9b3c1/Untitled+design+%281%29.png?content-type=image%2Fpng" alt="Company 10 Logo">
+                </a>
+                <p class="logo-title">City of Seminole</p>
+            </div> 
+            
+                                <!-- Logo 11 -->
+            <div class="logo-item">
+                <a href="https://www.mysouthpasadena.com/" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/64f97429-fa35-4f32-ab68-2b4939197229/south+pasadena+.png?content-type=image%2Fpng" alt="Company 11 Logo">
+                </a>
+                <p class="logo-title">City of South Pasadena</p>
+                
+            </div> 
+            
+                         <!-- Logo 12 -->
+            <div class="logo-item">
+                <a href="https://www.stpete.org/" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/0facd56c-a3a8-4d4d-bf1d-c19bee6fad93/City+of+St.+Pete.png?content-type=image%2Fpng" alt="Company 12 Logo">
+                </a>
+                <p class="logo-title">City of St. Petersburg</p>
+                
+            </div> 
+
+                                       <!-- Logo 13 -->
+            <div class="logo-item">
+                <a href="https://www.stpetebeach.org/" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/a8da2d4d-b588-452b-bd0f-622e897b4c1e/St.+pete+Beach+-+Transparent.png?content-type=image%2Fpng" alt="Company 13 Logo">
+                </a>
+                <p class="logo-title">City of St. Pete Beach</p>
+            </div>
+            
+                        <!-- Logo 14 -->
+            <div class="logo-item">
+                <a href="https://www.ctsfl.us/" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/c2b867f2-2eba-4793-b390-876e0d7a3ba4/City+of+Trapon+springs.png?content-type=image%2Fpng" alt="Company 14 Logo">
+                </a>
+                <p class="logo-title">City of Tarpon Springs</p>
+                
+            </div> 
+            
+                                   <!-- Logo 15 -->
+            <div class="logo-item">
+                <a href="https://www.mytreasureisland.org/" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/5f370163-5457-4fa4-bfd5-fda41231eaf7/City+of+Treasure+Island.png?content-type=image%2Fpng" alt="Company 15 Logo">
+                </a>
+                <p class="logo-title">City of Treasure Island</p>
+                
+            </div>
+            
+                         <!-- Logo 16 -->
+            <div class="logo-item">
+                <a href="https://www.mytreasureisland.org/" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/464af7d6-0294-4650-afee-4f29be8ab6fb/Indian+Shores+-+Transparent+.png?content-type=image%2Fpng" alt="Company 16 Logo">
+                </a>
+                <p class="logo-title">Town of Indian Shores</p>
+                
+            </div>
+            
+                      <!-- Logo 17 -->
+            <div class="logo-item">
+                <a href="https://townofredingtonshores.com/" class="logo-link" target="_blank" rel="noopener">
+                    <img src="https://images.squarespace-cdn.com/content/5a791046a803bb42b292588a/4d93b836-6cc5-4fe2-8ec5-485465482372/Reddington+shores.png?content-type=image%2Fpng" alt="Company 17 Logo">
+                </a>
+                <p class="logo-title">Town of Redington Shores</p>
+              </div>
+              
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>
